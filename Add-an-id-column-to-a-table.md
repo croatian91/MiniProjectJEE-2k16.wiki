@@ -2,6 +2,8 @@
 
 ***
 
+### Command
+
 `ALTER TABLE <table name> ADD id INT PRIMARY KEY AUTO_INCREMENT;`
 
 ***
