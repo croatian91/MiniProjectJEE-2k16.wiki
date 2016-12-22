@@ -8,6 +8,6 @@ After importing a csv file to a database, certain column types are not appropria
 
 ### Command
 
-`UPDATE table name SET <new column> = ST_GeomFromText(<source column>);`
+`UPDATE <table name> SET <new column> = ST_GeomFromText(<source column>);`
 
 ***
